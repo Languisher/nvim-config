@@ -1,0 +1,5 @@
+WRN 2026-04-27T11:23:22.554 ?.15697    server_start:197: Failed to start server: operation not permitted: /var/folders/zt/bxtnl3x5571crhz40hm_p0x40000gn/T/nvim.linnan/iGrlHh/nvim.15697.0
+WRN 2026-04-27T11:35:43.372 ?.34373    server_start:197: Failed to start server: operation not permitted: /var/folders/zt/bxtnl3x5571crhz40hm_p0x40000gn/T/nvim.linnan/cOnUTI/nvim.34373.0
+WRN 2026-04-27T11:35:43.372 ?.34372    server_start:197: Failed to start server: operation not permitted: /var/folders/zt/bxtnl3x5571crhz40hm_p0x40000gn/T/nvim.linnan/Ssmia0/nvim.34372.0
+WRN 2026-04-27T11:35:43.383 ?.34375    server_start:197: Failed to start server: operation not permitted: /var/folders/zt/bxtnl3x5571crhz40hm_p0x40000gn/T/nvim.linnan/ekQd9q/nvim.34375.0
+WRN 2026-04-27T11:35:43.383 ?.34374    server_start:197: Failed to start server: operation not permitted: /var/folders/zt/bxtnl3x5571crhz40hm_p0x40000gn/T/nvim.linnan/my13to/nvim.34374.0
